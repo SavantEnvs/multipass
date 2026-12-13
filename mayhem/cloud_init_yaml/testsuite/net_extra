@@ -1,0 +1,7 @@
+version: 2
+ethernets:
+  eth0:
+    match:
+      macaddress: "52:54:00:11:22:33"
+    dhcp4: true
+    set-name: eth0

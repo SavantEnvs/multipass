@@ -1,0 +1,11 @@
+# Build context for mayhem/Dockerfile: the FULL repo including .git (the grader uses the history),
+# minus local build outputs and editor/OS cruft.
+build/
+**/build/
+cmake-build-*/
+/fuzz_*
+*.o
+*.a
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,8 @@
+#cloud-config
+users:
+  - default
+packages: [git, "0755"]
+write_files:
+  - path: /a:b
+    content: |
+      hi

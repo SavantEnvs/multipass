@@ -1,0 +1,6 @@
+version: 2
+ethernets:
+  default:
+    match:
+      macaddress: "52:54:00:11:22:33"
+    dhcp4: true

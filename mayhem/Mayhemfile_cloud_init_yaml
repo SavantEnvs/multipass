@@ -1,0 +1,11 @@
+project: savantenvs/multipass
+target: cloud_init_yaml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cloud_init_yaml/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cloud_init_yaml
+    libfuzzer: true
+    timeout: 5
